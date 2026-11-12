@@ -1,0 +1,19 @@
+# Weening: Quit Vaping Tracker
+
+> Weening is a free iPhone app that helps adults cut down or quit vaping. It is made by SimpleCodingSolutions LLC.
+
+- App Store: https://apps.apple.com/us/app/weening-quit-vaping-tracker/id6825920038
+- Website: https://weeningapp.com/
+- Support: https://weeningapp.com/support.html
+- Privacy policy: https://weeningapp.com/privacy.html
+- TikTok: https://www.tiktok.com/@weening_app
+
+## Key facts
+- **What is Weening?** Weening is a free iPhone app that helps people cut down or quit vaping. It includes a craving SOS timer, daily check-ins, mood tracking, weekly progress reviews, a private journal, and a savings tracker.
+- **Is Weening free?** Yes. Everything needed to quit is free, with no ads and no paywalls. Optional tips support the developer and never unlock features.
+- **What happens if I slip and vape again?** Your progress never resets. Weening counts every vape-free day and every reduction, and treats a slip as information rather than failure.
+- **Can I cut down gradually instead of quitting all at once?** Yes. You can quit on a chosen date or follow a taper plan with a daily puff limit that shrinks over two to eight weeks.
+- **How does Weening help with cravings?** Tap Craving Right Now to start a five-minute timer with guided breathing, a grounding exercise, a check for hunger, anger, loneliness or tiredness, and a reminder of your reasons for quitting. Most cravings pass within three to five minutes.
+- **Can I quit vaping with a friend on Weening?** Yes. You can invite a friend to quit with you, text up to three people in one tap when a craving hits, and share milestone cards.
+- **Where is my data stored?** Everything stays on your iPhone. Weening has no accounts, analytics, or tracking, and voice journal entries are transcribed on the device.
+- **Who is Weening for?** Weening is designed for adults 18 and older who vape and want to cut down or quit. It offers general self-help tools, not medical advice.

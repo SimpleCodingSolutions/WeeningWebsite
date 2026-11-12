@@ -305,3 +305,7 @@ details p { margin: 0 0 16px; color: var(--muted); }
 .store-btn-light { background: #fff; color: #1E2A4A; margin-top: 24px; }
 nav a.nav-get { background: var(--accent); color: var(--accent-ink); }
 nav a.nav-get:hover { background: var(--accent); opacity: .9; }
+
+.home-faq { padding-block: 8px 64px; }
+.faq-inner { max-width: 720px; }
+.faq-inner .section-title { margin-bottom: 16px; }
