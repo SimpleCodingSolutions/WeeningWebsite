@@ -298,3 +298,10 @@ details p { margin: 0 0 16px; color: var(--muted); }
 .giving-inner { max-width: 720px; }
 .giving-inner p { font-size: 18px; margin: 0 0 10px; }
 .giving-note { color: var(--muted); font-size: 15px !important; }
+
+.store-btn { display: inline-flex; align-items: center; gap: 10px; padding: 10px 22px 10px 18px; border-radius: 14px; background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 20px; line-height: 1.1; text-align: left; }
+.store-btn small { display: block; font-size: 12px; font-weight: 500; opacity: .85; }
+.store-btn:hover { opacity: .9; }
+.store-btn-light { background: #fff; color: #1E2A4A; margin-top: 24px; }
+nav a.nav-get { background: var(--accent); color: var(--accent-ink); }
+nav a.nav-get:hover { background: var(--accent); opacity: .9; }
